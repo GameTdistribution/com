@@ -1,32 +1,16 @@
 /* --- ESTILOS GENERALES Y DISEÑO BASE --- */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #0f172a; /* Fondo oscuro moderno tipo gaming */
+    background-color: #0f172a;
     color: #e2e8f0;
 }
 
-/* Color de fondo personalizado equivalente a tus contenedores anteriores */
 .bg-slate {
     background-color: #1e293b;
-    border: 1px solid #334155;
-}
-
-main, section, aside, #contacto {
-    background-color: #1e293b;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
 h1, h2, h3, h4 {
-    color: #38bdf8; /* Azul brillante */
-}
-
-ul, ol {
-    padding-left: 20px;
-}
-
-li {
-    margin-bottom: 8px;
+    color: #38bdf8;
 }
 
 a {
@@ -36,10 +20,62 @@ a {
 
 a:hover {
     color: #7dd3fc;
-    text-decoration: underline;
 }
 
-/* --- CLASES DE UTILIDAD Y FORMULARIOS --- */
+/* --- NAVEGACIÓN POR PESTAÑAS --- */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(56, 189, 248, 0.1);
+    color: #38bdf8;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: #38bdf8;
+    color: #0f172a !important;
+    font-weight: 700;
+}
+
+/* --- TARJETAS DE PRODUCTO Y CATEGORÍAS --- */
+.producto-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+}
+
+.categoria-card {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.categoria-card:hover {
+    border-color: #38bdf8 !important;
+    transform: translateY(-2px);
+}
+
+/* --- PESTAÑAS DEL MODAL AUTH --- */
+#authTabs .nav-link {
+    color: #94a3b8;
+}
+
+#authTabs .nav-link.active {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+/* --- FORMULARIOS Y VALIDACIÓN --- */
 input:focus, select:focus, textarea:focus {
     background-color: #0f172a !important;
     color: #fff !important;
@@ -49,7 +85,7 @@ input:focus, select:focus, textarea:focus {
 .error {
     display: block;
     min-height: 1.2em;
-    font-size: 0.9em;
+    font-size: 0.85em;
 }
 
 .invalido {
@@ -62,15 +98,4 @@ input:focus, select:focus, textarea:focus {
 
 .mensaje {
     color: #7dd3fc;
-    font-weight: 600;
-}
-
-/* Adaptabilidad móvil adicional */
-@media (max-width: 576px) {
-    body {
-        padding: 4px;
-    }
-    h1 {
-        font-size: 1.8rem;
-    }
 }
